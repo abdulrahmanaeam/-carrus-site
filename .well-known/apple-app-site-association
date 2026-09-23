@@ -1,4 +1,15 @@
 {
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["L85RWMS29P.com.plenustudio.carpal"],
+        "components": [
+          { "/": "/open", "comment": "Opens Carrus on the garage" },
+          { "/": "/open/*", "comment": "Opens a place in Carrus: maintenance, assistant, settings, add-car, paywall" }
+        ]
+      }
+    ]
+  },
   "webcredentials": {
     "apps": ["L85RWMS29P.com.plenustudio.carpal"]
   }
